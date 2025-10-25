@@ -1,26 +1,233 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body {
+  background-color: #e5eaeb;
+  box-sizing: border-box;
+  font-family: Montserrat, sans-serif;
+  margin: 0;
+  padding: 0;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.main {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 50px;
+  min-height: 100vh;
+  width: 100%;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.container {
+  display: flex;
+  flex-direction: column;
+  margin: 0 20px;
+  position: relative;
+}
+
+.img-container {
+  align-items: center;
+  background: linear-gradient(0deg, #020024, #696969 47%, #020024);
+  display: flex;
+  flex-direction: column;
+  height: 400px;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.img-container svg {
+  height: 100%;
+  width: 100%;
+}
+
+.img {
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 80px;
+  max-width: 100%;
+}
+
+.title-div {
+  background-color: #2384ed;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  color: #fff;
+  position: -webkit-sticky;
+  position: sticky;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 auto;
+  padding: 10px 0;
+  text-align: center;
+  width: 70%;
+}
+
+.date {
+  margin: 5px 0;
+  text-align: right;
+}
+
+.date p {
+  margin: 0;
+}
+
+.select {
+  border-radius: 10px;
+  box-shadow: 3px 3px 5px #818181;
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 15px;
+  width: 100%;
+}
+
+.select-header {
+  align-self: center;
+  cursor: pointer;
+  display: flex;
+  justify-content: left;
+  width: 100%;
+}
+
+.icon-select {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+.select-title {
+  align-items: center;
+  display: flex;
+  font-size: 16px;
+  justify-content: space-between;
+  padding: 15px 15px 15px 0;
+  width: 100%;
+}
+
+.select-title p {
+  margin: 0;
+  width: 50%;
+}
+
+.select-title p span {
+  font-style: italic;
+  font-weight: 600;
+}
+
+.select-content {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.select-content-el {
+  align-items: center;
+  border-top: 1px solid #818181;
+  display: flex;
+  font-size: 16px;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.select-content-el p {
+  margin: 0;
+  text-align: right;
+}
+
+.text {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 20px 0;
+  text-align: justify;
+}
+
+.table {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.table-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 20px;
+  text-align: center;
+}
+
+.table-el {
+  align-items: center;
+  border-top: 1px solid #818181;
+  display: flex;
+  height: 50px;
+  justify-content: space-between;
+  margin: 0;
+}
+
+.table-el p {
+  margin: 0;
+  text-align: center;
+  width: 40%;
+}
+
+.table-el p span {
+  font-weight: 600;
+}
+
+.table-el .border {
+  border-right: 1px solid #818181;
+  height: 100%;
+  width: 0;
+}
+
+.div-certificate {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.certificate {
+  color: -webkit-link;
+  cursor: pointer;
+  margin: 0;
+  text-decoration: underline;
+}
+
+.modal {
+  align-items: center;
+  background: rgba(51, 51, 51, 0.58);
+  height: 100vh;
+  justify-content: center;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  width: 100%;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+}
+
+.close {
+  align-items: center;
+  display: flex;
+  justify-content: right;
+}
+
+.modal-img {
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 400px;
+  width: 300px;
+}
+
+@media screen and (max-width: 756px) {
+  .img-container {
+    height: 80px;
+    max-width: 100%;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+/*# sourceMappingURL=main.eb15fe1e.css.map*/
